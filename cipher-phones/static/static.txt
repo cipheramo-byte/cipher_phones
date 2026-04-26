@@ -1,0 +1,8 @@
+static/
+│
+├── style.css
+├── script.js   (optional)
+├── images/     (optional folder)
+│     ├── iphone.jpg
+│     ├── samsung.jpg
+│     ├── ps5.jpg
